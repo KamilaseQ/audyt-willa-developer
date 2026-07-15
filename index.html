@@ -339,7 +339,11 @@ table.cmp{width:100%;border-collapse:collapse;background:#fff;border:1px solid v
   border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,30px);
   background:#fff;display:flex;flex-direction:column;gap:14px;
 }
-.later h4{font-size:1.08rem;letter-spacing:-0.01em}
+.extension-note{
+  margin-top:22px;padding:18px 20px;border-left:4px solid var(--red);border-radius:0 12px 12px 0;
+  background:var(--wash);color:var(--ink);font-size:1rem;line-height:1.65;
+}
+.later h3{font-size:1.08rem;letter-spacing:-0.01em}
 .later p{font-size:.93rem}
 .later .lbl{font-size:.72rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--mut);display:block;margin-bottom:5px}
 
@@ -368,7 +372,7 @@ footer p{font-size:.85rem;color:var(--mut);max-width:none}
       <a href="#przeszkody">Przeszkody</a>
       <a href="#ulatwienia">Ułatwienia</a>
       <a href="#pakiety">Pakiety</a>
-      <a href="#dalej">Kolejne kroki</a>
+      <a href="#dalej">Rozszerzenia</a>
     </nav>
     <a class="btn btn-primary btn-small cta" href="tel:+48501747490">Zadzwoń: 501 747 490</a>
   </div>
@@ -1090,47 +1094,47 @@ footer p{font-size:.85rem;color:var(--mut);max-width:none}
   </div>
 </section>
 
-<!-- ====================================================== KOLEJNE KROKI -->
+<!-- ====================================================== ROZSZERZENIA -->
 <section id="dalej" aria-labelledby="dalej-h">
   <div class="wrap">
     <div class="section-head narrow">
-      <span class="kicker">Kolejne kroki · osobny etap</span>
-      <h2 id="dalej-h">Najpierw naprawiamy drogę do sprzedaży. Później budujemy większe narzędzia.</h2>
-      <p>Poniższe rozwiązania mogą przynieść dużą wartość, ale nie są zwykłą rozbudową strony. Wymagają osobnego przygotowania materiałów, ustalenia sposobu pracy biura sprzedaży oraz połączenia danych z&nbsp;wielu miejsc.</p>
-      <p><strong>Jeśli wykonamy je zbyt wcześnie, dołączymy kosztowne narzędzia do procesu, który nadal traci klientów na podstawowych krokach.</strong></p>
+      <span class="kicker">Możliwe rozszerzenia · wycena oddzielna</span>
+      <h2 id="dalej-h">Oferta obejmuje solidne fundamenty i&nbsp;rozwiązania poprawiające sprzedaż. W&nbsp;razie potrzeby można ją rozszerzyć.</h2>
+      <p>Pakiet 1 porządkuje fundamenty strony, a&nbsp;Pakiet 2 dodatkowo wzmacnia jej skuteczność sprzedażową. Poniższe rozwiązania można dołączyć jako osobno wyceniane rozszerzenia — po ustaleniu ich zakresu.</p>
+      <p class="extension-note"><strong>Rekomendujemy najpierw bardzo dobrze domknąć podstawowe luki.</strong> Dalsza rozbudowa przynosi najwięcej, gdy droga od zainteresowania do kontaktu nie traci już klientów.</p>
     </div>
 
     <div class="later-grid">
-      <div class="later">
-        <h4>Wirtualne spacery 3D</h4>
-        <p><span class="lbl">Dlaczego później</span>Trzeba przygotować osobne materiały i&nbsp;modele dla każdej inwestycji.</p>
-        <p><span class="lbl">Co może dać</span>Klient może obejrzeć mieszkanie bez wizyty na budowie.</p>
-      </div>
-      <div class="later">
-        <h4>Interaktywne wizualizacje pięter</h4>
-        <p><span class="lbl">Dlaczego później</span>Wymagają dokładnych planów, statusów mieszkań i&nbsp;regularnych aktualizacji.</p>
-        <p><span class="lbl">Co może dać</span>Łatwiejszy wybór piętra, położenia i&nbsp;widoku.</p>
-      </div>
-      <div class="later">
-        <h4>Jedno centrum obsługi sprzedaży</h4>
-        <p><span class="lbl">Dlaczego później</span>Najpierw trzeba ustalić sposób pracy zespołu i&nbsp;uporządkować dane.</p>
-        <p><span class="lbl">Co może dać</span>Maile, formularze, rozmowy i&nbsp;status klienta w&nbsp;jednym miejscu.</p>
-      </div>
-      <div class="later">
-        <h4>Automatyczne przypomnienia i&nbsp;wiadomości</h4>
-        <p><span class="lbl">Dlaczego później</span>Wymagają ustalenia treści, momentów kontaktu i&nbsp;zasad zgód.</p>
-        <p><span class="lbl">Co może dać</span>Mniej zapomnianych rozmów i&nbsp;szybszy powrót do zainteresowanych osób.</p>
-      </div>
-      <div class="later">
-        <h4>Panel klienta po zakupie</h4>
-        <p><span class="lbl">Dlaczego później</span>To osobny produkt obejmujący dokumenty, terminy i&nbsp;obsługę posprzedażową.</p>
-        <p><span class="lbl">Co może dać</span>Lepsza komunikacja po podpisaniu umowy.</p>
-      </div>
-      <div class="later">
-        <h4>Powiadomienia o&nbsp;nowych mieszkaniach</h4>
-        <p><span class="lbl">Dlaczego później</span>Potrzebne są spójne, aktualne dane o&nbsp;wszystkich lokalach.</p>
-        <p><span class="lbl">Co może dać</span>Powrót klientów, którzy wcześniej nie znaleźli odpowiedniej oferty.</p>
-      </div>
+      <article class="later">
+        <h3>Wirtualne spacery 3D</h3>
+        <p><span class="lbl">Co daje</span>Klient może obejrzeć mieszkanie bez wizyty na budowie.</p>
+        <p><span class="lbl">Co jest potrzebne</span>Osobne materiały i&nbsp;modele dla każdej inwestycji.</p>
+      </article>
+      <article class="later">
+        <h3>Interaktywne wizualizacje pięter</h3>
+        <p><span class="lbl">Co daje</span>Łatwiejszy wybór piętra, położenia i&nbsp;widoku.</p>
+        <p><span class="lbl">Co jest potrzebne</span>Dokładne plany, statusy mieszkań i&nbsp;regularne aktualizacje.</p>
+      </article>
+      <article class="later">
+        <h3>Jedno centrum obsługi sprzedaży</h3>
+        <p><span class="lbl">Co daje</span>Maile, formularze, rozmowy i&nbsp;status klienta w&nbsp;jednym miejscu.</p>
+        <p><span class="lbl">Co jest potrzebne</span>Ustalony sposób pracy zespołu i&nbsp;uporządkowane dane.</p>
+      </article>
+      <article class="later">
+        <h3>Automatyczne wiadomości i&nbsp;powiadomienia o&nbsp;mieszkaniach</h3>
+        <p><span class="lbl">Co daje</span>Mniej zapomnianych rozmów oraz powrót klientów, gdy pojawia się nowe mieszkanie lub zmienia się dostępność.</p>
+        <p><span class="lbl">Co jest potrzebne</span>Ustalone treści i&nbsp;momenty kontaktu, zasady zgód oraz spójne dane o&nbsp;lokalach.</p>
+      </article>
+      <article class="later">
+        <h3>Panel klienta po zakupie</h3>
+        <p><span class="lbl">Co daje</span>Lepsza komunikacja po podpisaniu umowy.</p>
+        <p><span class="lbl">Co jest potrzebne</span>Osobny projekt obejmujący dokumenty, terminy i&nbsp;obsługę posprzedażową.</p>
+      </article>
+      <article class="later">
+        <h3>Pozycjonowanie w&nbsp;Google</h3>
+        <p><span class="lbl">Co daje</span>Więcej osób szukających mieszkania w&nbsp;danej lokalizacji trafia na stronę bez płatnych reklam.</p>
+        <p><span class="lbl">Co jest potrzebne</span>Praca ciągła, rozłożona na miesiące — najlepsze efekty daje na dopracowanej stronie.</p>
+      </article>
     </div>
   </div>
 </section>
