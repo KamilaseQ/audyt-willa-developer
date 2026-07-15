@@ -310,27 +310,25 @@ table.cmp{width:100%;border-collapse:collapse;background:#fff;border:1px solid v
   background:var(--ink);color:#fff;font-size:.85rem;font-weight:600;letter-spacing:.02em;border-bottom:0;
 }
 .cmp thead th:nth-child(2),.cmp thead th:nth-child(3){text-align:center;width:170px}
+.cmp thead .th-sub{display:block;font-weight:500;font-size:.72rem;opacity:.8;margin-top:2px}
 .cmp td.v{text-align:center}
 .cmp tbody tr:nth-child(even) td{background:#FBFAF8}
 .cmp tbody tr:last-child td{border-bottom:0}
 .cmp td.feat{color:var(--ink);font-weight:500}
-.tick{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--wash);align-items:center;justify-content:center}
+.tick,.cross{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center;vertical-align:middle}
+.tick{background:#E3F2E8}
 .tick svg{display:block}
-.dash{color:#B9B4AD;font-weight:600}
+.tick svg path{stroke:#15803D}
+.cross{background:#FAECED}
+.cross svg{display:block}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:719px){
-  table.cmp,.cmp tbody,.cmp tr,.cmp td{display:block}
-  table.cmp{border:0;background:none;overflow:visible}
-  .cmp thead{display:none}
-  .cmp tbody tr{
-    display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid var(--line);
-    border-radius:14px;margin-bottom:12px;overflow:hidden;
-  }
-  .cmp tbody tr:nth-child(even) td{background:#fff}
-  .cmp td.feat{grid-column:1/-1;border-bottom:1px solid var(--line-soft);font-size:.94rem;padding:13px 16px 11px}
-  .cmp td.v{border-bottom:0;padding:10px 16px 14px;text-align:left;display:flex;align-items:center;gap:10px}
-  .cmp td.v + td.v{border-left:1px solid var(--line-soft)}
-  .cmp td.v::before{content:attr(data-l);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+  .cmp th,.cmp td{padding:10px 8px;font-size:.85rem}
+  .cmp td.feat{padding-left:14px;line-height:1.4}
+  .cmp thead th:first-child{padding-left:14px}
+  .cmp thead th:nth-child(2),.cmp thead th:nth-child(3){width:66px;font-size:.78rem;padding:10px 4px}
+  .cmp thead .th-sub{display:none}
+  .tick,.cross{width:22px;height:22px}
 }
 
 /* ---------- kolejne kroki ---------- */
@@ -1063,8 +1061,8 @@ footer p{font-size:.85rem;color:var(--mut);max-width:none}
         <thead>
           <tr>
             <th scope="col">Zakres prac</th>
-            <th scope="col">Pakiet 1<br>Bezpieczna podstawa</th>
-            <th scope="col">Pakiet 2<br>Strona wspierająca sprzedaż</th>
+            <th scope="col">Pakiet 1<span class="th-sub">Bezpieczna podstawa</span></th>
+            <th scope="col">Pakiet 2<span class="th-sub">Strona wspierająca sprzedaż</span></th>
           </tr>
         </thead>
         <tbody>
@@ -1078,14 +1076,14 @@ footer p{font-size:.85rem;color:var(--mut);max-width:none}
           <tr><td class="feat">Polskie okno zgód na pliki cookie</td><td class="v" data-l="Pakiet 1"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
           <tr><td class="feat">Polityka prywatności i informacja przy formularzach</td><td class="v" data-l="Pakiet 1"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
           <tr><td class="feat">Sprawdzenie najważniejszych dróg klienta</td><td class="v" data-l="Pakiet 1"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
-          <tr><td class="feat">Uporządkowanie i poprawa wersji na telefon</td><td class="v" data-l="Pakiet 1"><span class="dash" aria-hidden="true">—</span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
-          <tr><td class="feat">Wyszukiwarka mieszkań na stronie głównej</td><td class="v" data-l="Pakiet 1"><span class="dash" aria-hidden="true">—</span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
-          <tr><td class="feat">Automatyczne dołączanie oglądanego mieszkania do zapytania</td><td class="v" data-l="Pakiet 1"><span class="dash" aria-hidden="true">—</span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
-          <tr><td class="feat">Czytelne nazwy, opisy i ścieżki powrotu</td><td class="v" data-l="Pakiet 1"><span class="dash" aria-hidden="true">—</span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
-          <tr><td class="feat">Porządek w spisie publicznych stron</td><td class="v" data-l="Pakiet 1"><span class="dash" aria-hidden="true">—</span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
-          <tr><td class="feat">Mocniejsze pokazanie zalet Willa Developer</td><td class="v" data-l="Pakiet 1"><span class="dash" aria-hidden="true">—</span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
-          <tr><td class="feat">Wyeksponowanie ukończonych inwestycji</td><td class="v" data-l="Pakiet 1"><span class="dash" aria-hidden="true">—</span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
-          <tr><td class="feat">Kalkulator szacowanej raty</td><td class="v" data-l="Pakiet 1"><span class="dash" aria-hidden="true">—</span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
+          <tr><td class="feat">Uporządkowanie i poprawa wersji na telefon</td><td class="v" data-l="Pakiet 1"><span class="cross" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="#C0161D" stroke-width="3" stroke-linecap="round"/></svg></span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
+          <tr><td class="feat">Wyszukiwarka mieszkań na stronie głównej</td><td class="v" data-l="Pakiet 1"><span class="cross" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="#C0161D" stroke-width="3" stroke-linecap="round"/></svg></span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
+          <tr><td class="feat">Automatyczne dołączanie oglądanego mieszkania do zapytania</td><td class="v" data-l="Pakiet 1"><span class="cross" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="#C0161D" stroke-width="3" stroke-linecap="round"/></svg></span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
+          <tr><td class="feat">Czytelne nazwy, opisy i ścieżki powrotu</td><td class="v" data-l="Pakiet 1"><span class="cross" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="#C0161D" stroke-width="3" stroke-linecap="round"/></svg></span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
+          <tr><td class="feat">Porządek w spisie publicznych stron</td><td class="v" data-l="Pakiet 1"><span class="cross" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="#C0161D" stroke-width="3" stroke-linecap="round"/></svg></span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
+          <tr><td class="feat">Mocniejsze pokazanie zalet Willa Developer</td><td class="v" data-l="Pakiet 1"><span class="cross" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="#C0161D" stroke-width="3" stroke-linecap="round"/></svg></span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
+          <tr><td class="feat">Wyeksponowanie ukończonych inwestycji</td><td class="v" data-l="Pakiet 1"><span class="cross" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="#C0161D" stroke-width="3" stroke-linecap="round"/></svg></span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
+          <tr><td class="feat">Kalkulator szacowanej raty</td><td class="v" data-l="Pakiet 1"><span class="cross" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="#C0161D" stroke-width="3" stroke-linecap="round"/></svg></span><span class="sr">nie</span></td><td class="v" data-l="Pakiet 2"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#23272C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr">tak</span></td></tr>
         </tbody>
       </table>
     </div>
